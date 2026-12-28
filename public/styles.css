@@ -2201,3 +2201,6 @@ html.translated-rtl .footer-grid {
         grid-template-columns: 1fr;
     }
 }
+
+/* Mobile horizontal overflow guard */
+html, body { overflow-x: clip !important; max-width: 100% !important; }
