@@ -88,7 +88,7 @@ img {
 
 /* --- Ambient Glow Overlays (Minimalist Radial Blue Highlights) --- */
 .bg-glow {
-    position: absolute;
+    position: fixed;
     border-radius: 50%;
     filter: blur(100px);
     z-index: -1;
@@ -2204,3 +2204,5 @@ html.translated-rtl .footer-grid {
 
 /* Mobile horizontal overflow guard */
 html, body { overflow-x: clip !important; max-width: 100% !important; }
+
+@media (max-width: 900px) { .bg-glow-1, .bg-glow-2 { display: none !important; } }
